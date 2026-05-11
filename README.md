@@ -37,3 +37,4 @@ Versão do Java: Ajuste do projeto para rodar no JDK 17, garantindo compatibilid
 
 Segurança: Gestão de API Keys e configuração de pacotes (package names) para evitar erros de compilação.
 
+API REST desenvolvida com Spring Boot 3 e Spring AI para transcrição de áudio utilizando o modelo Whisper da OpenAI. 🎙️🤖
